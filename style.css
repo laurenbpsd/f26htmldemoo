@@ -95,8 +95,11 @@ nav a:hover{
     color: #EAAA00;
     transition: color 0.5s ease;
 }
-.news a:hover{ 
-    width: 275px;
-    height: 350px;
-    transition: width 0.5s ease, height 0.5s ease;
+.schedule:hover{
+    transition: 0.5s ease;
+    scale: 1.05;
+}
+.news img:hover{
+    transition: 0.5s ease;
+    scale: 1.05;
 }
