@@ -86,20 +86,27 @@ nav a:hover{
 .newstxt a{
     color: #ffffff; font-family: 'Oswald'; font-style: normal; font-weight: 400;
 }
-.newstxt a:hover{
-    color: #ddcba4;
-  text-decoration: underline;
-  transition: color 0.5s ease;
-}
-.newstxt h3:hover{
-    color: #EAAA00;
-    transition: color 0.5s ease;
-}
 .schedule:hover{
     transition: 0.5s ease;
     scale: 1.05;
 }
-.news img:hover{
-    transition: 0.5s ease;
-    scale: 1.05;
+.news img,
+.newstxt h3{
+    transition: color 0.5s ease, transform 0.5s ease;
+}
+.news a:hover img{
+    transform: scale(1.05);
+}
+.content:has(.news a:nth-child(1):hover) .newstxt a:nth-child(1) h3,
+.content:has(.news a:nth-child(2):hover) .newstxt a:nth-child(2) h3,
+.content:has(.news a:nth-child(3):hover) .newstxt a:nth-child(3) h3,
+.content:has(.newstxt a:nth-child(1):hover) .news a:nth-child(1) img,
+.content:has(.newstxt a:nth-child(2):hover) .news a:nth-child(2) img,
+.content:has(.newstxt a:nth-child(3):hover) .news a:nth-child(3) img{
+    transform: scale(1.05);
+}
+.content:has(.news a:nth-child(1):hover) .newstxt a:nth-child(1) h3,
+.content:has(.news a:nth-child(2):hover) .newstxt a:nth-child(2) h3,
+.content:has(.news a:nth-child(3):hover) .newstxt a:nth-child(3) h3{
+    color: #EAAA00;
 }
