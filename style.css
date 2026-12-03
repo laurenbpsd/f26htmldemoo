@@ -110,3 +110,154 @@ nav a:hover{
 .content:has(.news a:nth-child(3):hover) .newstxt a:nth-child(3) h3{
     color: #EAAA00;
 }
+.schedule-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header & Legend */
+.schedule-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  font-size: 0.875rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.swatch.home { background-color: var(--wild-green); }
+.swatch.away { background-color: var(--away-bg); border: 1px solid #9ca3af; }
+
+/* 7-Column Grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.weekdays {
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+/* Day Card Base */
+.day-card {
+  min-height: 165px;
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--border-color);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.day-card:not(.empty):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* State Themes */
+.day-card.empty {
+  background-color: var(--empty-bg);
+  border-color: transparent;
+}
+
+.day-card.away {
+  background-color: var(--away-bg);
+  color: var(--text-dark);
+}
+
+.day-card.home {
+  background-color: var(--wild-green);
+  color: #ffffff;
+  border-color: var(--wild-green);
+}
+
+/* Card Internals */
+.date-num {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.matchup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.team-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.game-time {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.day-card.home .game-time {
+  color: var(--wild-gold);
+}
+
+.broadcast-link {
+  font-size: 0.72rem;
+  text-decoration: underline;
+  color: inherit;
+  opacity: 0.9;
+}
+
+/* Bottom Embed/Action Bar */
+.card-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(128, 128, 128, 0.2);
+  font-size: 0.85rem;
+}
+
+.card-actions a,
+.card-actions button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+}
+
+.divider {
+  opacity: 0.35;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .calendar-grid {
+    grid-template-columns: 1fr; /* Stack cards vertically on mobile */
+  }
+  .weekdays, .day-card.empty {
+    display: none; /* Hide empty days and column headers on small screens */
+  }
+}

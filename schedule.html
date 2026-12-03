@@ -21,6 +21,88 @@
     </header>
     <main>
        <h1>2026-27 Game Schedule</h1>
+       <div class="schedule-wrapper">
+  <!-- Header & Legend -->
+  <div class="schedule-header">
+    <h2>December 2026</h2>
+    <div class="legend">
+      <span class="legend-item"><i class="swatch home"></i> Home</span>
+      <span class="legend-item"><i class="swatch away"></i> Away</span>
+    </div>
+  </div>
+
+  <!-- Day Names -->
+  <div class="calendar-grid weekdays">
+    <div>Sunday</div>
+    <div>Monday</div>
+    <div>Tuesday</div>
+    <div>Wednesday</div>
+    <div>Thursday</div>
+    <div>Friday</div>
+    <div>Saturday</div>
+  </div>
+
+  <!-- Calendar Days -->
+  <div class="calendar-grid days">
+    <!-- Empty Leading Offset Cells -->
+    <div class="day-card empty"></div>
+    <div class="day-card empty"></div>
+
+    <!-- Completed Away Game (Dec 1) -->
+    <div class="day-card away">
+      <span class="date-num">1</span>
+      <div class="matchup">
+        <img src="anaheim-logo.png" alt="ANA" class="team-logo" />
+        <strong class="result">W 5-4 (OT)</strong>
+      </div>
+      <div class="card-actions">
+        <a href="#boxscore" title="Box Score">📄</a>
+        <span class="divider">|</span>
+        <!-- Trigger for an embedded video modal -->
+        <button class="embed-trigger" data-video="https://www.youtube.com/embed/VIDEO_ID" title="Watch Recap">▶</button>
+      </div>
+    </div>
+
+    <!-- Empty Day (Dec 2) -->
+    <div class="day-card empty">
+      <span class="date-num">2</span>
+    </div>
+
+    <!-- Upcoming Away Game (Dec 3) -->
+    <div class="day-card away">
+      <span class="date-num">3</span>
+      <div class="matchup">
+        <img src="kings-logo.png" alt="LAK" class="team-logo" />
+        <div class="game-time">9:00 PM CST</div>
+        <a href="#broadcasts" class="broadcast-link">Wild+ &amp; 2 more &gt;</a>
+      </div>
+      <div class="card-actions">
+        <a href="#details" title="Game Center">📄</a>
+      </div>
+    </div>
+
+    <!-- Empty Day (Dec 4) -->
+    <div class="day-card empty">
+      <span class="date-num">4</span>
+    </div>
+
+    <!-- Upcoming Home Game (Dec 5) -->
+    <div class="day-card home">
+      <span class="date-num">5</span>
+      <div class="matchup">
+        <img src="flyers-logo.png" alt="PHI" class="team-logo" />
+        <div class="game-time">7:00 PM CST</div>
+        <a href="#broadcasts" class="broadcast-link">Wild+ &amp; 2 more &gt;</a>
+      </div>
+      <div class="card-actions">
+        <!-- Link/Embed to Ticketmaster or SeatGeek -->
+        <a href="#tickets" title="Buy Tickets">🎟️</a>
+        <span class="divider">|</span>
+        <a href="#details" title="Game Center">📄</a>
+      </div>
+    </div>
+  </div>
+</div>
         <h4>For ticketing information, please click the game on calendar date to be redirected to our ticket services.</h4>
     </main>
     <footer>
