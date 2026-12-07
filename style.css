@@ -456,3 +456,125 @@ nav a:hover{
     display: none;
   }
 }
+/* Apply to the single container holding ALL day cards */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+/* Prevent oversized logos from stretching columns */
+.day-card img {
+  max-width: 72px;
+  max-height: 72px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.day-card img {
+  max-width: 72px;
+  max-height: 72px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+/* Makes sure the parent grid controls ALL cards across all weeks */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* If you wrapped each week in a <div class="week"> or <div class="row">,
+   this dissolves the wrapper so the 7 columns apply to every week: */
+.calendar-grid > .week,
+.calendar-grid > .row {
+  display: contents;
+}
+
+/* Ensures every individual day card stays strictly inside 1 column */
+.day-card {
+  grid-column: span 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-auto-rows: minmax(170px, auto);
+  gap: 10px;
+  height: auto;
+  overflow: visible;
+}
+/* 1. Pull the calendar grid directly beneath the Sunday–Saturday row */
+main,
+.calendar-wrapper,
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 8px;
+  min-height: auto;
+}
+
+.weekdays {
+  margin: 0 0 8px 0;
+  padding: 0;
+  height: auto;
+  min-height: 0;
+}
+
+.calendar-grid {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* 2. Make weekday labels & Home/Away legend legible on dark green */
+.weekdays div,
+.legend,
+.legend-item {
+  color: #ffffff;
+}
+
+/* 3. Fix blue underlined links on dark green Home cards (Dec 8, 12, 15, 18, 19, 22, 26, 28) */
+.day-card.home .broadcast,
+.day-card.home a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.day-card.away .broadcast,
+.day-card.away a {
+  color: #111111;
+  text-decoration: underline;
+}
+
+/* 4. Prevent broken image alt text from overflowing card height */
+.day-card {
+  height: 185px;
+  overflow: hidden;
+}
+/* Force zero extra gap between every child block inside <main> */
+main > * {
+  margin-top: 0 !important;
+  margin-bottom: 10px !important;
+}
+
+/* Remove any tall fixed height or space-between stretching */
+main,
+body {
+  justify-content: flex-start !important;
+  align-content: flex-start !important;
+}
+
+/* If your weekday labels are inside a <table>, <ul>, or custom row div */
+main > div:first-of-type,
+main > header,
+main > section:first-of-type {
+  min-height: 0 !important;
+  height: auto !important;
+  padding-bottom: 0 !important;
+}
