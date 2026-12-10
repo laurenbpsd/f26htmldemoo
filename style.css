@@ -154,6 +154,8 @@ nav a:hover{
   font-weight: 700;
   font-size: 0.9rem;
   margin-bottom: 8px;
+  font-family: 'Oswald', sans-serif;
+  color: #ddcba4;
 }
 
 /* Day Card Base */
@@ -195,6 +197,7 @@ nav a:hover{
   font-size: 0.85rem;
   font-weight: 600;
   opacity: 0.85;
+  font-family: 'Oswald', sans-serif;
 }
 
 .matchup {
@@ -284,10 +287,10 @@ nav a:hover{
 :root {
   --wild-green: #154734;
   --wild-gold: #ddc48e;
-  --away-bg: #ffffff;
+  --away-bg: #c4beb2;
   --empty-bg: #f1f3f5;
   --border-color: #dce0e4;
-  --text-dark: #111827;
+  --text-light: #c2f3b8;
 }
 
 .schedule-wrapper {
@@ -409,6 +412,7 @@ nav a:hover{
 .game-time {
   font-size: 0.8rem;
   font-weight: 700;
+  font-family: 'Oswald', sans-serif;
 }
 
 .day-card.home .game-time {
@@ -431,6 +435,7 @@ nav a:hover{
   padding-top: 8px;
   border-top: 1px solid rgba(128, 128, 128, 0.2);
   font-size: 0.85rem;
+  font-family: 'Oswald', sans-serif;
 }
 
 .card-actions a,
