@@ -310,3 +310,23 @@ h5{
   color: #FFFFFF;
   text-align: left !important;
 }
+.forwaroster li:hover{ 
+  text-decoration: underline;
+  text-decoration-color: #690000;
+  transition: 0.5s ease; 
+  transform: scale(1.02);
+}
+.forwaroster li{
+  text-decoration: underline;
+  text-decoration-color: #FFFFFF;
+}
+.defensemen li:hover{ 
+  text-decoration: underline;
+  text-decoration-color: #690000;
+  transition: 0.5s ease; 
+  transform: scale(1.02);
+}
+.defensemen li{
+  text-decoration: underline;
+  text-decoration-color: #FFFFFF;
+}
