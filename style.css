@@ -59,7 +59,7 @@ main{
     align-items: center;
     text-align: center;
 }
-h1, h2, h3, h4{
+h1, h2, h3, h4, li{
     width: 100%;
     display: block;
     text-align: left;
@@ -309,4 +309,19 @@ h5{
   font-family: 'Oswald', sans-serif;
   color: #FFFFFF;
   text-align: left !important;
+}
+.fwd-roster li:hover,
+li:hover {
+    transition: color 0.5s ease, transform 0.5s ease;
+    color: #EAAA00;
+    text-decoration: underline;
+    transform: scale(1.02);
+    text-decoration-color:#FFFFFF;
+}
+.forwaroster{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
 }
