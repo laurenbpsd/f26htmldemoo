@@ -286,3 +286,21 @@ nav a:hover{
     display: none;
   }
 }
+.fwd-roster,
+.fwd-roster ul,
+ul {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  width: 100% !important;
+  text-align: left !important;
+  display: block !important;
+}
+
+.fwd-roster li,
+li {
+  font-family: 'Oswald', sans-serif;
+  color: #FFFFFF;
+  text-align: left !important;
+}
