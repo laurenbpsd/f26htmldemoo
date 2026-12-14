@@ -329,3 +329,16 @@ h5{
   text-decoration: underline;
   text-decoration-color: #FFFFFF;
 }
+main a {
+  width: 100%;
+  display: block;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: #FFFFFF;
+}
+main a:hover{
+  text-decoration: underline;
+  text-decoration-color: #690000;
+  transition: 0.5s ease; 
+  transform: scale(1.02);
+}
